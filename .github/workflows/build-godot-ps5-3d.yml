@@ -183,7 +183,7 @@ jobs:
           root = Path('/tmp/godot-3d-app')
           data = json.loads((root/'sce_sys/param.json').read_text())
           data.update(titleId='PPSA99848', conceptId='99848',
-                      contentId='UP9000-PPSA99848_00-GODOT3DTESTGAME',
+                      contentId='UP9000-PPSA99848_00-GODOT3DTESTGAME1',
                       contentVersion='01.000.022')
           data['localizedParameters']['en-US']['titleName'] = '3D TestGodot'
           (root/'sce_sys/param.json').write_text(json.dumps(data, indent=2) + '\n')

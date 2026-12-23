@@ -76,7 +76,7 @@ case "$module_set" in
                   disable_3d=no
                   disable_xr=yes
                   disable_advanced_gui=yes)
-    echo 'GODOT_PS5_3D_MODULE_SET_ENABLED=1'
+    module_flags+=(module_ogg_enabled=yes module_vorbis_enabled=yes module_theora_enabled=yes module_bcdec_enabled=yes); echo 'GODOT_PS5_3D_MODULE_SET_ENABLED=1'
     ;;
   game3d)
     # M29: broader runtime profile for REAL 3D games. Adds glTF/meshopt,
